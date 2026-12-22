@@ -25,12 +25,11 @@ All files and their SHA-256 checksums are also listed on the [download page](htt
 | [`kallubi-wallet-desktop`](https://github.com/Kallubi/kallubi-wallet-desktop) | Kallubi BSV Wallet v1.0.5 for Windows, macOS & Linux |
 | [`kallubi-wallet-android`](https://github.com/Kallubi/kallubi-wallet-android) | Kallubi BSV Wallet v1.0.5 for Android |
 | [`kallubi-bsv-explorer`](https://github.com/Kallubi/kallubi-bsv-explorer) | Live BSV Explorer ([kallubi-bsv-explorer.de](https://kallubi-bsv-explorer.de)) |
-| [`kallubi-paybutton`](https://github.com/Kallubi/kallubi-paybutton) | BSV Pay Button |
-| [`WordSV`](https://github.com/Kallubi/WordSV) | WordSV |
-| [`kallubi-site-check`](https://github.com/Kallubi/kallubi-site-check) | Site check tool |
+| [`kallubi-paybutton`](https://github.com/Kallubi/kallubi-paybutton) | Kallubi Pay Button **v1.3.0** — drop-in, non-custodial "Pay with BSV" button |
+| [`WordSV`](https://github.com/Kallubi/WordSV) | WordSV — open, independently verifiable document proofs (planning stage) |
+| [`kallubi-site-check`](https://github.com/Kallubi/kallubi-site-check) | Kallubi Site Check **v1.2.1** — free, passive website check for fake-site warning signs (EN/DE) |
 | [`kallubi-ai-hub`](https://github.com/Kallubi/kallubi-ai-hub) | Kallubi AI Hub **v1.0.0 Universal** — local workstation cockpit for Windows 11, Linux, macOS & Mobile PWA ([Release v1.0.0](https://github.com/Kallubi/kallubi-ai-hub/releases/tag/v1.0.0), Apache-2.0) |
 
-> `kallubi-bsv-wallet` is an earlier legacy repository, superseded by `kallubi-wallet-desktop` and `kallubi-wallet-android`.
 
 ## Documentation, Verification & Links
 
